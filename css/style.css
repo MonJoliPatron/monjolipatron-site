@@ -57,3 +57,5 @@ footer.site small{display:block;margin-top:32px;color:#aeb7cc;font-size:14px}
 header.site img,footer.site img{margin-left:-12px}
 .article h1{font-size:clamp(32px,4.6vw,46px)}
 .crumbs{margin-bottom:20px}
+.meta{font-size:15px;color:var(--muted);margin:10px 0 18px}
+.article h2{margin-top:44px}
